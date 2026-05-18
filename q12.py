@@ -1,0 +1,8 @@
+#12. Which of these cannot be used as a key in a Python dictionary?
+#10.5
+#(1,2,3)
+#[1,2,3]
+#‘key’
+
+
+#answer = [1, 2, 3]
